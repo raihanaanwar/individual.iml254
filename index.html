@@ -1,0 +1,172 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Personal Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<!-- HEADER BANNER -->
+
+<div class="header-banner">
+
+    <img src="images/banner.png" alt="My Personal Website Banner">
+
+        </div>
+
+    <div class="homepage">
+
+       <nav class="menu">
+            <a href="index.html">Home</a>
+            <a href="about me.html">About Me</a>
+            <a href="family.html">My Family</a>
+            <a href="my reading corner.html">My Reading Corner</a>
+            <a href="my soundtrack.html">My Soundtrack</a>
+            <a href="circle of friends.html">Circle of Friends</a>
+            <a href="screen diaries.html">Screen Diaries</a>
+            <a href="snapshots.html">Snapshots</a>
+        </nav>
+
+
+        <div class="intro">
+            <h1>MY PERSONAL WEBSITE</h1>
+
+            <p>
+                Welcome to my little space!
+                Here, you can get to know more about me,
+                my interests, favourite things and memories.
+Click anywhere to play song!!!
+            </p>
+
+            <a href="About me.html" class="start-button">START</a>
+        </div>
+
+    </div>
+
+
+    <!-- IMAGE SLIDESHOW -->
+
+    <br><br>
+
+    <h1 align="center">Slice of Life...</h1>
+
+    <div class="slideshow">
+
+        <div class="slides">
+            <img src="images/small rai5.jpg" alt="My Photo">
+            <img src="images/parade faculty.jpg" alt="My Memories">
+            <img src="images/pre dip1.jpg" alt="My Favourite Moments">
+            <img src="images/family4.jpg" alt="My Life">
+        </div>
+
+    </div>
+
+
+    <!-- SLIDESHOW SCRIPT -->
+
+    <script>
+        let currentSlide = 0;
+        const slides = document.querySelectorAll(".slides img");
+
+        function showSlides() {
+
+            slides.forEach((slide) => {
+                slide.style.display = "none";
+            });
+
+            currentSlide++;
+
+            if (currentSlide > slides.length) {
+                currentSlide = 1;
+            }
+
+            slides[currentSlide - 1].style.display = "block";
+
+            setTimeout(showSlides, 3000);
+        }
+
+        showSlides();
+    </script>
+
+
+   
+<div class="music-player">
+    <div class="music-icon">♫</div>
+
+    <div class="music-info">
+        <h3>A Little Background Music</h3>
+        <p>♡ TUIDE - SUN KISS (Instrumental) ♡</p>
+
+        <audio autoplay loop controls>
+            <source src="audio/TUIDE -SUN KISS Instrumental.mp3" type="audio/mpeg">
+        </audio>
+    </div>
+
+    <div class="music-decoration">✿</div>
+</div>
+<button class="back-top" onclick="topFunction()">
+    <span>✿</span>
+    BACK TO TOP
+    <span>♡</span>
+</button>
+</script>
+<!-- SOCIAL MEDIA & CONTACT -->
+        <section class="social-contact">
+
+            <h2>My Social Media & Contact ♡</h2>
+
+            <p class="social-intro">
+                Here are some ways to connect with me!
+            </p>
+
+            <table class="social-table">
+
+                <tr>
+                    <th>Platform</th>
+                    <th>My Details</th>
+                </tr>
+
+                <tr>
+                    <td>📷 Instagram</td>
+                    <td>
+                        <a href="https://www.instagram.com/rhnaanwr/?hl=en" target="_blank">
+                            @rhnaanwr
+                        </a>
+                    </td>
+              </tr>
+                <tr>
+                    <td>📧 Email</td>
+                    <td>raihanaackerman@gmail.com</td>
+                </tr>
+
+                <tr>
+                    <td>📱 Contact Number</td>
+                    <td>011-33928869</td>
+                </tr>
+
+            </table>
+
+        </section>
+        <!-- END SOCIAL MEDIA & CONTACT -->
+
+    </main>
+    <!-- COPYRIGHT -->
+
+    <footer class="copyright">
+        <p>© 2026 Raeehana Website. All Rights Reserved.</p>
+    </footer>
+
+    <!-- Other website content -->
+
+    <script src="interactive.js"></script>
+<script>
+function topFunction() {
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+}
+</script>
+</body>
+</html>

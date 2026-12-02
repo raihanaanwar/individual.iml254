@@ -1,0 +1,185 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Screen Diaries</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="page">
+
+         <nav class="menu">
+            <a href="index.html">Home</a>
+            <a href="about me.html">About Me</a>
+            <a href="family.html">My Family</a>
+            <a href="my reading corner.html">My Reading Corner</a>
+            <a href="my soundtrack.html">My Soundtrack</a>
+            <a href="circle of friends.html">Circle of Friends</a>
+            <a href="screen diaries.html">Screen Diaries</a>
+            <a href="snapshots.html">Snapshots</a>
+        </nav>
+
+
+        <div class="content">
+
+            <section id="screen" class="screen-diaries">
+
+                <h1>♡ Screen Diaries ♡</h1>
+
+                <p class="screen-intro">
+                    A little collection of movies and stories
+                    that I love watching.
+                </p>
+
+
+
+<!-- FEATURED MOVIE -->
+
+<div class="featured-movie">
+
+    <img src="images/movie1.png"
+         alt="Pride and Prejudice"
+         onclick="openTrailer('Ur_DIHs92NM')">
+
+    <div class="featured-info">
+
+        <p class="featured-label">✦ FEATURED MOVIE ✦</p>
+        <h2>Pride & Prejudice</h2>
+
+        <p><b>Genre:</b> Romance / Drama</p>
+        <p><b>Rating:</b> ★★★★★</p>
+
+        <p>
+            This is one of my favourite movies.
+            I love the story, characters and
+            beautiful moments in this movie. All of it was perfect.
+        </p>
+
+        <button onclick="openTrailer('Ur_DIHs92NM')">
+            ▶ Watch Trailer
+        </button>
+
+    </div>
+</div>
+
+
+<!-- MORE MOVIES -->
+
+<h2 class="more-title">♡ More Movies/Series I Love ♡</h2>
+
+<div class="movie-gallery">
+
+    <div class="movie-item">
+        <img src="images/movie2.jpg"
+             onclick="openTrailer('ZQRNgx4tFjo')"
+             alt="Movie 2">
+    </div>
+
+    <div class="movie-item">
+        <img src="images/series1.jpg"
+             onclick="openTrailer('0NXZRqesdLs')"
+             alt="Series 1">
+    </div>
+
+    <div class="movie-item">
+        <img src="images/movie3.jpg"
+             onclick="openTrailer('KeGqX4GVBZE')"
+             alt="Movie 3">
+    </div>
+
+    <div class="movie-item">
+        <img src="images/movie4.jpg"
+             onclick="openTrailer('2mbsapmW0bg')"
+             alt="Movie 4">
+    </div>
+
+    <div class="movie-item">
+        <img src="images/movie5.jpg"
+             onclick="openTrailer('o7mYYXToqmw')"
+             alt="Movie 5">
+    </div>
+
+    <div class="movie-item">
+        <img src="images/movie6.jpg"
+             onclick="openTrailer('vWOHwI_FgAo')"
+             alt="Movie 6">
+    </div>
+
+    <div class="movie-item">
+        <img src="images/movie7.jpg"
+             onclick="openTrailer('Di310WS8zLk')"
+             alt="Movie 7">
+    </div>
+
+    <div class="movie-item">
+        <img src="images/series2.jpg"
+             onclick="openTrailer('pJpPCkFHitM')"
+             alt="Series 2">
+    </div>
+
+</div>
+
+
+<!-- TRAILER POPUP -->
+
+<div id="trailer-popup" class="trailer-popup">
+
+    <div class="trailer-content">
+
+        <span class="close-btn" onclick="closeTrailer()">
+            &times;
+        </span>
+
+        <iframe id="trailer-frame"
+                width="850"
+                height="480"
+                src=""
+                title="Movie Trailer"
+                frameborder="0"
+                allow="autoplay; encrypted-media; picture-in-picture"
+                allowfullscreen>
+        </iframe>
+
+    </div>
+</div>
+
+    <!-- JAVASCRIPT -->
+
+    <script>
+ 
+f
+function openTrailer(videoID) {
+
+    let frame = document.getElementById("trailer-frame");
+
+    frame.src = "https://www.youtube.com/embed/" +
+                videoID + "?autoplay=1";
+
+    document.getElementById("trailer-popup").style.display = "flex";
+}
+
+function closeTrailer() {
+
+    let frame = document.getElementById("trailer-frame");
+
+    frame.src = "";
+
+    document.getElementById("trailer-popup").style.display = "none";
+}
+
+
+</script>
+<!-- Other website content -->
+
+    <script src="interactive.js"></script>
+<button onclick="window.scrollTo({
+    top: 0,
+    behavior: 'smooth'
+})" class="back-top">
+    ↑ Back to Top ♡
+</button>
+
+</body>
+</html>
